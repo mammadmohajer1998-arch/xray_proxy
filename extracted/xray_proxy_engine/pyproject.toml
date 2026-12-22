@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xray-proxy-engine"
+version = "86.0.0"
+description = "Dual-Core Xray & sing-box Proxy Scanner, Anti-DPI Revival Engine & Live Web Dashboard (Python 3.11–3.14+)"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Android",
+]
+dependencies = [
+    "orjson>=3.11.0",
+    "aiodns>=3.2.0",
+    "aiosqlite>=0.21.0",
+    "rich>=13.9.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+android = ["aiosqlite>=0.21.0", "rich>=13.9.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

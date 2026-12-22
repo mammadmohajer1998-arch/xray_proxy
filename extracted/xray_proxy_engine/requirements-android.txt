@@ -1,0 +1,4 @@
+# وابستگی‌های سبک و بدون نیاز به کامپایلر Rust/C برای Android 16 (Termux — Python 3.11 تا 3.14+)
+# orjson و aiodns به‌صورت خودکار در نبودشان روی stdlib json و DoH خالص fallback می‌شوند
+aiosqlite>=0.21.0
+rich>=13.9.4

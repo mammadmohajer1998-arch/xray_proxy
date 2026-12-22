@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+output/
+.pytest_cache/
+bin/*.exe
+bin/xray
+bin/sing-box

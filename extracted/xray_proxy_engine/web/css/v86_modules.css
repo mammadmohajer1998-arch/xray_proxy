@@ -1,0 +1,16 @@
+/* Modular v86/v87 Dashboard Stylesheet (theme-aware, served with gzip + ETag) */
+.v86-pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:8px;padding:7px 10px;background:var(--panel2);border:1px solid var(--border);border-radius:10px;font-size:12px}
+.v86-pager-grp{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+#healthyTbody tr{content-visibility:auto;contain-intrinsic-size:38px}
+.v86-spark-box{display:flex;align-items:center;gap:10px;margin-top:8px;padding:8px 10px;background:var(--panel2);border:1px solid var(--border);border-radius:10px;flex-wrap:wrap}
+.v86-spark-svg{width:190px;height:36px;display:block;flex-shrink:0}
+.v86-badge-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+
+/* Modular v87 Innovative Studios Styles */
+.v87-heat-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:8px}
+@media(max-width:640px){.v87-heat-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.v87-hcell{padding:5px 3px;border-radius:7px;text-align:center;font-size:10.5px;border:1px solid var(--border);background:var(--panel2);color:var(--text)}
+.v87-hcell.light{background:var(--ok-bg);border-color:var(--ok-bd);color:var(--ok-tx)}
+.v87-hcell.moderate{background:var(--warn-bg);border-color:var(--warn-bd);color:var(--warn-tx)}
+.v87-hcell.heavy{background:var(--err-bg);border-color:var(--err-bd);color:var(--err-tx)}
+.v87-hcell.now{outline:2px solid var(--accent)}
